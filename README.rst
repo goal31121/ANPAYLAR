@@ -1,4 +1,4 @@
-*AnPyLar*
+
 =========
 
 .. image:: https://img.shields.io/github/release/anpylar/anpylar.svg
